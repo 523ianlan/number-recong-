@@ -1,0 +1,2 @@
+"""Handwritten digit recognition package."""
+

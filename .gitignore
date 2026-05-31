@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env / local env
+.venv/
+venv/
+env/
+
+# Training / experiment outputs
+outputs/
+outputs_smoke/
+
+# Dataset
+data/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
